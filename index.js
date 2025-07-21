@@ -19,7 +19,7 @@ const client = new MongoClient(uri, {
     deprecationErrors: true,
   }
 });
-
+// async function
 async function run() {
   try {
     
